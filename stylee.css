@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fce4ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+.screen.active {
+    display: flex;
+}
+
+#gif-cat, .header-gif {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #d81b60;
+    margin-bottom: 20px;
+}
+
+/* ღილაკები */
+.buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+button {
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#yes-btn {
+    background-color: #4caf50;
+    color: white;
+}
+
+#no-btn {
+    background-color: #e53935;
+    color: white;
+}
+
+/* საჩუქრების ბარათები */
+.gifts-container {
+    display: flex;
+    gap: 15px;
+}
+
+.gift-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.gift-card:hover {
+    transform: translateY(-5px);
+}
+
+.box {
+    font-size: 40px;
+}
+
+/* 14 ფოტოს გალერეა scroll-ით */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    max-height: 360px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.photo-frame img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* მუსიკის ბარათი */
+.music-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* წერილი */
+.letter-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    color: #444;
+    line-height: 1.6;
+}
+
+.signature {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #d81b60;
+}
+
+/* უკან დაბრუნების ღილაკი */
+.back-btn {
+    margin-top: 20px;
+    background-color: #d81b60;
+    color: white;
+}
