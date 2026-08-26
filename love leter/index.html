@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do you love me?</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <!--კითხვის სექცია-->
+    <div id="question-screen" class="screen active">
+        <img id="gif-cat" src="Hello Kitty Pink GIF.gif" alt="Cat gif">
+        <h2 id="question-txt">Do you love me?</h2>
+        <div class="buttons">
+            <button id="yes-btn">YES</button>
+            <button id="no-btn">NO</button>
+        </div>
+    </div>
+
+    <!--საჩუქრების სექცია-->
+    <div id="gifts-screen" class="screen">
+        <h2>I Knew you'd say yes 💖</h2>
+        <img class="header-gif" src="hello kitty coffee GIF.gif" alt="Kitty coffee">
+        <div class="gifts-container">
+            <div class="gift-card" onclick="openGift(1)">
+                <div class="box">🎁</div>
+                <p>GIFT 1</p>
+            </div>
+            <div class="gift-card" onclick="openGift(2)">
+                <div class="box">🎁</div>
+                <p>GIFT 2</p>
+            </div>
+            <div class="gift-card" onclick="openGift(3)">
+                <div class="box">🎁</div>
+                <p>GIFT 3</p>
+            </div>
+        </div>
+    </div>
+
+    <!--საჩუქარი 1 ფოტოები-->
+    <div id="gift-1-screen" class="screen">
+        <h2>Captured Memories 📸</h2>
+        <div class="gallery">
+            <div class="photo-frame"><img src="photo (1).jpg" alt="Memory 1"></div>
+            <div class="photo-frame"><img src="photo (2).jpg" alt="Memory 2"></div>
+            <div class="photo-frame"><img src="photo (3).jpg" alt="Memory 3"></div>
+            <div class="photo-frame"><img src="photo (4).jpg" alt="Memory 4"></div>
+            <div class="photo-frame"><img src="photo (5).jpg" alt="Memory 5"></div>
+            <div class="photo-frame"><img src="photo (6).jpg" alt="Memory 6"></div>
+            <div class="photo-frame"><img src="photo (7).jpg" alt="Memory 7"></div>
+            <div class="photo-frame"><img src="photo (8).jpg" alt="Memory 8"></div>
+            <div class="photo-frame"><img src="photo (9).jpg" alt="Memory 9"></div>
+            <div class="photo-frame"><img src="photo (10).jpg" alt="Memory 10"></div>
+            <div class="photo-frame"><img src="photo (11).jpg" alt="Memory 11"></div>
+            <div class="photo-frame"><img src="photo (12).jpg" alt="Memory 12"></div>
+            <div class="photo-frame"><img src="photo (13).jpg" alt="Memory 13"></div>
+            <div class="photo-frame"><img src="photo (14).jpg" alt="Memory 14"></div>
+        </div>
+        <button class="back-btn" onclick="showGifts()">Go Back</button>
+    </div>
+
+    <!--საჩუქარი 2 მუსიკა-->
+    <div id="gift-2-screen" class="screen">
+        <h2>A music that reminds me of us 🎵</h2>
+        <div class="music-card">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/vLMD-PPqpDA?si=5cFAj7WtNsVd5tTk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <button class="back-btn" onclick="showGifts()">Go Back</button>
+    </div>
+
+    <!--საჩუქარი 3 წერილი-->
+    <div id="gift-3-screen" class="screen">
+        <div class="letter-card">
+            <h2>MY LOVE 💌</h2>
+            <p></p>
+            <p class="signature">Forever yours 💖</p>
+        </div>
+        <button class="back-btn" onclick="showGifts()">Go Back</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
